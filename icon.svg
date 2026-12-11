@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Page Capture</title>
+  <rect id="background" width="128" height="128" rx="28" fill="#c50429"/>
+  <g id="corners" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path id="corner-top-left" d="M30 52V40a10 10 0 0 1 10-10h12"/>
+    <path id="corner-top-right" d="M76 30h12a10 10 0 0 1 10 10v12"/>
+    <path id="corner-bottom-right" d="M98 76v12a10 10 0 0 1-10 10H76"/>
+    <path id="corner-bottom-left" d="M52 98H40a10 10 0 0 1-10-10V76"/>
+  </g>
+  <circle id="focus-point" cx="64" cy="64" r="13" fill="#ffffff"/>
+</svg>
