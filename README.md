@@ -8,4 +8,4 @@ Signed Firefox releases of Page Capture. They also work in Firefox-based browser
 
 ## Install
 
-Open [page-capture-firefox.xpi](https://github.com/S9yN37/PageCapture-Releases/releases/latest/download/page-capture-firefox.xpi) in Firefox and confirm; if it only downloads, open it from the Downloads panel. It then updates itself with each release.
+[Firefox add-on](https://github.com/S9yN37/PageCapture-Releases/releases/latest/download/page-capture-firefox.xpi): open it in Firefox; it updates itself with each release.
